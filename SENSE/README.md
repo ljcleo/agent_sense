@@ -29,7 +29,7 @@ SENSE/
 ```bash
 conda create -n autogen python=3.10
 conda activate autogen
-pip install pyautogen
+pip install ag2
 pip install autogen-agentchat~=0.2
 pip install "fschat[model_worker,webui]"
 pip install vllm
